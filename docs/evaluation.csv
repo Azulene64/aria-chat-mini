@@ -1,0 +1,5 @@
+model,hits,social,identity,support,knowledge,addition,memory,revision,two_fields,valid,capped,unique,bpb
+H5,30,6,5,6,3,1,4,2,3,64,1,57,1.2595687236704103
+S5,27,6,6,5,4,0,4,2,0,64,0,43,1.263720065091861
+L5,23,6,5,4,4,0,2,2,0,64,0,41,1.2735398614435733
+T5,21,5,4,3,4,1,2,1,1,63,0,47,1.399185679734971
